@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --color-default: #2fffba;
+  --color-hover: #8fffdc;
+  --ui-key-bg: rgba(47, 255, 186, 0.32);
+  --ui-key-border: rgba(47, 255, 186, 0.62);
+  --ui-accent: #2fffba;
+  --ui-label-bg: rgba(47, 255, 186, 0.45);
+  --ui-label-bg-hover: rgba(47, 255, 186, 0.56);
+  --ui-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+  --ui-selected: rgba(47, 255, 186, 0.78);
+  --ui-selected-glow: rgba(47, 255, 186, 0.38);
+  --ui-panel-bg: rgba(47, 255, 186, 0.45);
+  --ui-panel-bg-hover: rgba(47, 255, 186, 0.58);
+}
+
+body {
+  visibility: hidden;
+  user-select: none;
+  white-space: nowrap;
+  margin: 0;
+  user-select: none;
+  overflow: hidden;
+}
+
+p {
+  margin: 0;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 40;
+}
+
+#eye {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22pt;
+  fill: black;
+  display: none;
+}
+
+.eye-hover {
+  fill: var(--color-default);
+}
+
+#options-wrapper {
+  position: absolute;
+  top: calc(49%);
+  left: calc(50% + 22pt);
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.control-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.2rem;
+  font-family: "Nunito", sans-serif;
+  font-size: 8.4pt;
+  color: rgba(216, 255, 250, 0.92);
+}
+
+.control-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  border: 1px solid var(--ui-key-border);
+  background: var(--ui-key-bg);
+  box-shadow: var(--ui-shadow);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.control-pill.key-e {
+  min-width: 1.18rem;
+  height: 1.18rem;
+  font-size: 7.7pt;
+}
+
+.control-pill.arrows {
+  min-width: 2rem;
+  height: 1.18rem;
+  font-size: 7.5pt;
+  letter-spacing: 0.03rem;
+}
+
+.control-text {
+  font-weight: 600;
+  color: rgba(216, 255, 250, 0.78);
+}
+
+.option-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Nunito", sans-serif;
+  font-size: 10.2pt;
+  line-height: 1;
+  margin: 1pt 0;
+  transition: 140ms ease;
+  transform-origin: left top;
+  gap: 0.28rem;
+  opacity: 0.86;
+}
+
+.option-container:hover {
+  transform: translateX(1px);
+  opacity: 1;
+}
+
+.option-container.is-selected {
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+.option-icon {
+  font-size: 8.5pt;
+  line-height: 1;
+  margin-left: 0.22rem;
+  color: var(--ui-accent);
+  opacity: 0.86;
+}
+
+.option-label {
+  font-weight: 700;
+  background: var(--ui-panel-bg);
+  color: #eaffff;
+  padding: 0.32rem 0.7rem;
+  border-radius: 3px;
+  box-shadow: var(--ui-shadow);
+  border: 1px solid rgba(116, 182, 245, 0.4);
+  min-width: 13.5rem;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+}
+
+.option-container:hover .option-label {
+  background: var(--ui-panel-bg-hover);
+  border-color: rgba(151, 202, 250, 0.5);
+}
+
+.option-container.is-selected .option-label {
+  background: linear-gradient(90deg, rgba(47, 255, 186, 0.72) 0%, rgba(47, 255, 186, 0.58) 100%);
+  border-color: var(--ui-selected);
+  box-shadow: 0 0 0 1px var(--ui-selected-glow), 0 0 12px var(--ui-selected-glow), var(--ui-shadow);
+}
